@@ -1,0 +1,27 @@
+{
+  "posts": [
+    {
+      "id": "92c8",
+      "title": "tuan",
+      "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR4dbCwIwhQomEhhv72AeVtuYmwWk9u3nUtJXaSw-r8Mx8DAgrjiql6ykr9JS4cK-8UtEQ8iwLNNQekONiro-vDSfjNVlDxSZjk5DvUg30",
+      "content": "dsnfjnsgfdhrgeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+      "status": true
+    },
+    {
+      "id": "c482",
+      "title": "dvdv",
+      "image": "dvdv",
+      "content": "dvdv",
+      "date": "2025-09-18",
+      "status": true
+    },
+    {
+      "id": "240c",
+      "title": "efegr",
+      "image": "gergerg",
+      "date": "2025-09-18T12:46:54.621Z",
+      "content": "regergerg",
+      "status": "active"
+    }
+  ]
+}
